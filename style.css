@@ -1,0 +1,42 @@
+.logo img {
+    width: 134px;
+    cursor: pointer;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.right ul {
+    display: flex;
+    gap: 34px;
+}
+
+.right ul li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+li img {
+    width: 20px;
+}
+
+.end img {
+    width: 23px;
+    align-items: center;
+}
+
+.end {
+    display: flex;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.right ul li img {
+    padding: 0px 6px;
+}
